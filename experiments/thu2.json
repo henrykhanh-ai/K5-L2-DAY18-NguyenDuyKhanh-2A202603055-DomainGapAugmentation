@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 100 ảnh synthetic (ít hơn thu1) vào 30 ảnh thật: giả thuyết ít synthetic hơn giảm nhiễu domain gap, giữ AP50 thật tốt mà không bị ảnh synthetic lấn át.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,83 @@
+{
+  "name": "thu6",
+  "seed": 1,
+  "config": {
+    "note": "Kết hợp lọc synthetic của thu5 với FDA của thu4: kiểm tra hai thay đổi có ích riêng lẻ có tiếp tục tăng AP50 ảnh thật khi dùng cùng nhau không.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 103,
+  "labels": "b9decd1761c0",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 11,
+        "fp": 8,
+        "ap50": 52.1,
+        "recall": 44.0,
+        "precision": 57.9
+      },
+      "car": {
+        "support": 114,
+        "tp": 66,
+        "fp": 17,
+        "ap50": 69.1,
+        "recall": 57.9,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 77,
+        "fp": 25,
+        "ap50": 60.6,
+        "recall": 55.4,
+        "precision": 75.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "seed": 0,
+  "config": {
+    "note": "Nền thu1 (30 thật + 200 synth), chỉ thêm lật ngang fliplr=0.5: giả thuyết lật ngang tăng đa dạng hướng xe/người nên cải thiện AP50 thật so với thu1.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 97,
+  "labels": "b9decd1761c0",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 12,
+        "fp": 7,
+        "ap50": 45.8,
+        "recall": 48.0,
+        "precision": 63.2
+      },
+      "car": {
+        "support": 114,
+        "tp": 62,
+        "fp": 19,
+        "ap50": 62.1,
+        "recall": 54.4,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 74,
+        "fp": 26,
+        "ap50": 54.0,
+        "recall": 53.2,
+        "precision": 74.0
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.9,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Nền thu1 (30 thật + 200 synth), chỉ thêm lật ngang fliplr=0.5: giả thuyết lật ngang tăng đa dạng hướng xe/người nên cải thiện AP50 thật so với thu1.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

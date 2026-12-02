@@ -1,0 +1,82 @@
+{
+  "name": "thu4",
+  "seed": 0,
+  "config": {
+    "note": "Nền thu1 (30 thật + 200 synth) + offline FDA (copies 1, apply_to synth, mượn màu từ ảnh train thật): giả thuyết chuyển phong cách màu ảnh synth sang giống ảnh thật sẽ thu hẹp domain gap và tăng AP50 thật so với thu1.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 105,
+  "labels": "b9decd1761c0",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 25,
+        "tp": 11,
+        "fp": 7,
+        "ap50": 43.9,
+        "recall": 44.0,
+        "precision": 61.1
+      },
+      "car": {
+        "support": 114,
+        "tp": 70,
+        "fp": 22,
+        "ap50": 70.2,
+        "recall": 61.4,
+        "precision": 76.1
+      },
+      "all": {
+        "support": 139,
+        "tp": 81,
+        "fp": 29,
+        "ap50": 57.0,
+        "recall": 58.3,
+        "precision": 73.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "note": "Nền thu1 (30 thật + 200 synth), chỉ thêm lọc synthetic bằng danh sách loại tay (163 ảnh xấu): giả thuyết bỏ ảnh synthetic kém chất lượng giúp 200 ảnh chọn ra sạch hơn nên tăng AP50 thật so với thu1.",
+  "real": 1,
+  "synth": {"count": 200, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

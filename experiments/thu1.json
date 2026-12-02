@@ -1,0 +1,10 @@
+{
+  "note": "Trộn 200 ảnh synthetic vào 30 ảnh thật: giả thuyết thêm dữ liệu synthetic sẽ tăng recall trên ảnh thật so với real_only nhờ nhiều mẫu hơn.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

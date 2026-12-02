@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp lọc synthetic của thu5 với FDA của thu4: kiểm tra hai thay đổi có ích riêng lẻ có tiếp tục tăng AP50 ảnh thật khi dùng cùng nhau không.",
+  "real": 1,
+  "synth": {"count": 200, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

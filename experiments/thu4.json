@@ -1,0 +1,10 @@
+{
+  "note": "Nền thu1 (30 thật + 200 synth) + offline FDA (copies 1, apply_to synth, mượn màu từ ảnh train thật): giả thuyết chuyển phong cách màu ảnh synth sang giống ảnh thật sẽ thu hẹp domain gap và tăng AP50 thật so với thu1.",
+  "real": 1,
+  "synth": {"count": 200},
+  "augment": {},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda"},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
